@@ -81,6 +81,3 @@ The skill triggers on requests to understand, learn, or be walked through C# cod
 
 Edit `SKILL.md` to adjust the lesson format, the teaching style, or the pacing. To make it follow the conventions of one stack (for example a specific layering or data-access pattern), add a short section describing them.
 
-## License
-
-Add the license of your choice (for example MIT) in a `LICENSE` file.
